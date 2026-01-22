@@ -1,7 +1,7 @@
 # Connect to Exchange Online
 Connect-ExchangeOnline
 
-# Get a list of all mailboxes in the organization (domain: @frginc.onmicrosoft.com)
+# Get a list of all mailboxes in the organization (domain: @organizationname.com)
 $users = Get-Mailbox -resultSize Unlimited
 
 # Create an empty array to store permissions

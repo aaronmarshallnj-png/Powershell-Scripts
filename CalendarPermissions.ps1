@@ -25,3 +25,5 @@ foreach ($user in $users) {
 
     # Export the results to a CSV file (path can be modified to your needs)
     $permissions | Export-Csv -Path "C:\Calendar_Permissions.csv"
+    # Disconnect from Exchange Online
+    Disconnect-ExchangeOnline -Confirm:$false
